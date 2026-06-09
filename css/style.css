@@ -18,15 +18,19 @@ h3{
 label{
     display: block;
     padding: 20px 0px;
+    margin: 10px;
 }
 
 input{
     display: block;
     margin: 10px 0px;
+    padding: 6px;
+    border: 20px solid 1px;
+    border-radius: 5px;
 }
 
 form{
-    background-color: rgb(8, 181, 255);
+    background-color: rgba(8, 181, 255, 0.344);
     padding: 20px;
     border-radius: 10px;
     box-shadow: 0 6px ;
