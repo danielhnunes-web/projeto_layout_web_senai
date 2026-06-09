@@ -33,7 +33,7 @@ input{
 form{
     background-color: rgba(8, 181, 255, 0.344);
     padding: 20px;
-    border-radius: 10px;
-    box-shadow: 0 6px ;
-    width: 300px;
+    border-radius: 5px;
+    box-shadow: 0 2px 10px;
+    width: 200px;
 }
