@@ -3,10 +3,13 @@ body{
 }
 
 #geral{
-    color: rgb(224, 63, 63);
     width: 600px;
     min-height: 800px;
     margin: 20px auto;
     padding: 20px;
+}
+h3{
     text-align: center;
+    text-transform: uppercase;
+    color: brown;
 }
